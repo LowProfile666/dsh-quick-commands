@@ -1,6 +1,6 @@
 {
   "name": "@lowprofile666/dsh-quick-commands",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Quick command chips above the composer plus a settings page to manage prompt commands.",
   "type": "module",
   "main": "lib/index.js",

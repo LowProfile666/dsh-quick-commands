@@ -37,7 +37,8 @@ git clone https://github.com/LowProfile666/dsh-quick-commands.git
 - **参数占位不用记写法**：设置页编辑 prompt 时，标题右侧有「插入参数」按钮，在光标处放入 `$ARGUMENTS` 占位，发送时会被实际参数替换；不插入时参数自动追加在末尾。
   - 勾选「需要参数」后还可填「参数提示」（`argHint`，≤200 字），手敲 `/名称` 时在输入框浮层里显示，告诉使用者该填什么。
 - **使用次数统计**：宿主端累计（下拉点选、胶囊点击、手敲 `/名称` 都算），存 `$DSH_HOME/quick-commands-usage.json`，与指令配置分开，存指令不会清零；菜单与胶囊按次数倒序。
-- **设置页**：设置 → 快捷指令，顶部显示「共 N 条 · 累计 M 次」；增删改命令（名称 / 别名 / 描述 / prompt / 是否需要参数 / 参数提示），新增与编辑走弹窗，保存即生效。
+- **设置页**：设置 → 快捷指令，顶部显示「共 N 条 · 累计 M 次」；增删改命令（显示名称 / 名称 / 别名 / 描述 / prompt / 是否需要参数 / 参数提示），新增与编辑走弹窗，保存即生效（胶囊与下拉立即跟着变）。
+- **中文显示名**：可给命令填「显示名称」，胶囊和下拉里展示这个名字（例如「验收」），斜杠指令仍然是 `name`（例如 `/ys`）。
 - **斜杠输入照常可用**：命令同时注册进宿主命令目录，输入框里敲 `/` 依然能搜到。
 
 ## 配置
@@ -48,8 +49,9 @@ git clone https://github.com/LowProfile666/dsh-quick-commands.git
 {
   "commands": [
     {
-      "name": "pm-exp",
-      "aliases": ["pmexp"],
+      "name": "ys",
+      "label": "验收",
+      "aliases": ["yanshou"],
       "description": "沉淀本次会话的 PM 回复经验",
       "type": "prompt",
       "prompt": "……$ARGUMENTS",
@@ -62,6 +64,7 @@ git clone https://github.com/LowProfile666/dsh-quick-commands.git
 
 - 本插件只注册 `type: "prompt"`（缺省 type 也按 prompt 处理）；`exec` / `alias` 条目原样保留在文件里，设置页显示为只读，本插件不执行它们。
 - `args: "required"` 为可选扩展字段：点击后预填输入框等参数；没有该字段时按无参数命令处理。
+- `label`（可选，≤60 字）：胶囊与下拉菜单里显示的名称，可以写中文（如「验收」）；斜杠命令本身仍用 `name` / `aliases`。
 - `argHint`（可选，≤200 字）：手敲 `/名称` 时输入框浮层里显示的参数说明，同时作为宿主斜杠面板的参数 hint。
 - prompt 中 `$ARGUMENTS` 原位替换为参数；未出现时参数追加在末尾。
 - 文件热重载（300ms 防抖），外部编辑器改文件也生效。
