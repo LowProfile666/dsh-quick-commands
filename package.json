@@ -1,7 +1,7 @@
 {
   "name": "@lowprofile666/dsh-quick-commands",
   "version": "0.1.0",
-  "description": "Quick slash-command chips above the composer plus a settings page to manage prompt commands (shares slash-commands.json).",
+  "description": "Quick command chips above the composer plus a settings page to manage prompt commands.",
   "type": "module",
   "main": "lib/index.js",
   "exports": {

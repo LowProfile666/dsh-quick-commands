@@ -1,6 +1,6 @@
 # dsh-quick-commands
 
-输入框工具栏内平铺指令胶囊 + 输入框上方下拉按钮 + 设置页管理，替代 [dsh-slash-command](https://github.com/) 的交互方式（两者共用 `$DSH_HOME/slash-commands.json`）。
+输入框工具栏内平铺指令胶囊 + 输入框上方下拉按钮 + 设置页管理。
 
 ## 安装
 
@@ -42,7 +42,7 @@ git clone https://github.com/LowProfile666/dsh-quick-commands.git
 
 ## 配置
 
-与 dsh-slash-command 共用 `$DSH_HOME/slash-commands.json`（默认 `~/.dsh/slash-commands.json`）：
+本插件的配置文件是 `$DSH_HOME/slash-commands.json`（默认 `~/.dsh/slash-commands.json`）：
 
 ```json
 {
@@ -60,8 +60,8 @@ git clone https://github.com/LowProfile666/dsh-quick-commands.git
 }
 ```
 
-- 本插件只注册 `type: "prompt"`（缺省 type 也按 prompt 处理）；`exec` / `alias` 条目原样保留在文件里，设置页显示为只读，交给其他插件处理。
-- `args: "required"` 为可选扩展字段：点击后预填输入框等参数；旧插件会忽略该字段。
+- 本插件只注册 `type: "prompt"`（缺省 type 也按 prompt 处理）；`exec` / `alias` 条目原样保留在文件里，设置页显示为只读，本插件不执行它们。
+- `args: "required"` 为可选扩展字段：点击后预填输入框等参数；没有该字段时按无参数命令处理。
 - `argHint`（可选，≤200 字）：手敲 `/名称` 时输入框浮层里显示的参数说明，同时作为宿主斜杠面板的参数 hint。
 - prompt 中 `$ARGUMENTS` 原位替换为参数；未出现时参数追加在末尾。
 - 文件热重载（300ms 防抖），外部编辑器改文件也生效。
@@ -79,7 +79,7 @@ git clone https://github.com/LowProfile666/dsh-quick-commands.git
 
 ## 注意
 
-- 与 dsh-slash-command 同时启用时，同名命令先到先得（后注册者告警跳过），建议只装一个。
+- 命令名不能与宿主内置命令重名；重名时该条会被跳过并在日志里告警，换个名字即可。
 
 ## License
 
