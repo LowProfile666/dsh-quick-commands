@@ -10,7 +10,12 @@
   },
   "metadata": {
     "categories": {
-      "input": { "title": { "en": "Composer & input", "zh": "输入框与输入" } }
+      "input": {
+        "title": {
+          "en": "Composer & input",
+          "zh": "输入框与输入"
+        }
+      }
     },
     "labels": {},
     "sortKeys": {}
@@ -18,7 +23,10 @@
   "plugins": [
     {
       "name": "@lowprofile666/dsh-quick-commands",
-      "title": { "en": "Quick commands", "zh": "快捷指令" },
+      "title": {
+        "en": "Quick commands",
+        "zh": "快捷指令"
+      },
       "description": {
         "en": "Pinned slash-command chips above the composer, a dropdown entry, and a settings page to manage prompt commands.",
         "zh": "在输入框工具栏平铺 / 指令胶囊、下拉入口，并在设置页管理 prompt 命令。"
@@ -32,18 +40,23 @@
       },
       "metadata": {
         "category": "input",
-        "keywords": ["slash-commands", "prompt-library", "composer", "input"],
+        "keywords": [
+          "slash-commands",
+          "prompt-library",
+          "composer",
+          "input"
+        ],
         "labels": [],
         "sortKeys": {}
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1796959800,
+          "version": "0.1.1",
+          "publishTimestamp": 1796969157,
           "source": {
             "type": "git",
             "url": "https://github.com/LowProfile666/dsh-quick-commands.git",
-            "commit": "aeb5953a6fff9b74ead33677de2784329c6aa1dd"
+            "commit": "8274d16e48956d4d7e742fcbac0341a10402bd04"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0"
