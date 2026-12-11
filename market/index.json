@@ -43,7 +43,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/LowProfile666/dsh-quick-commands.git",
-            "commit": "a634dd1a22bba34d9a9ded7ef64a05557b47713e"
+            "commit": "aeb5953a6fff9b74ead33677de2784329c6aa1dd"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0"
