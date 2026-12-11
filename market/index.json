@@ -23,7 +23,7 @@
         "en": "Pinned slash-command chips above the composer, a dropdown entry, and a settings page to manage prompt commands.",
         "zh": "在输入框工具栏平铺 / 指令胶囊、下拉入口，并在设置页管理 prompt 命令。"
       },
-      "icon": "https://raw.githubusercontent.com/LowProfile666/dsh-quick-commands/main/icon.svg",
+      "icon": "https://cdn.jsdelivr.net/gh/LowProfile666/dsh-quick-commands@main/icon.svg",
       "author": "LowProfile666",
       "homepage": "https://github.com/LowProfile666/dsh-quick-commands#readme",
       "repository": {
