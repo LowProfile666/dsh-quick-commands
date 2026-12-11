@@ -51,12 +51,12 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1796969157,
+          "version": "0.1.2",
+          "publishTimestamp": 1796971143,
           "source": {
             "type": "git",
             "url": "https://github.com/LowProfile666/dsh-quick-commands.git",
-            "commit": "8274d16e48956d4d7e742fcbac0341a10402bd04"
+            "commit": "c1ae2b480dc91ca3c5e90aada4c5778abd413a26"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0"
